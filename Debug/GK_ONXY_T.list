@@ -1776,27 +1776,27 @@ int main(void)
  8000dbc:	480f      	ldr	r0, [pc, #60]	@ (8000dfc <main+0x78>)
  8000dbe:	f003 f8f3 	bl	8003fa8 <DBG_PrintNow>
 
-  DBG_Channel_Printf(CHANNEL_COM, "Test 1 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_COM, "bb 1 youuu....\r\n");
  8000dc2:	490f      	ldr	r1, [pc, #60]	@ (8000e00 <main+0x7c>)
  8000dc4:	2000      	movs	r0, #0
  8000dc6:	f003 f87f 	bl	8003ec8 <DBG_Channel_Printf>
-  DBG_Channel_Printf(CHANNEL_COM, "Test 1 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_COM, "bb 1 youuu....\r\n");
  8000dca:	490d      	ldr	r1, [pc, #52]	@ (8000e00 <main+0x7c>)
  8000dcc:	2000      	movs	r0, #0
  8000dce:	f003 f87b 	bl	8003ec8 <DBG_Channel_Printf>
-  DBG_Channel_Printf(CHANNEL_SNF, "Test 2 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_SNF, "bb 2 youuu....\r\n");
  8000dd2:	490c      	ldr	r1, [pc, #48]	@ (8000e04 <main+0x80>)
  8000dd4:	2001      	movs	r0, #1
  8000dd6:	f003 f877 	bl	8003ec8 <DBG_Channel_Printf>
-  DBG_Channel_Printf(CHANNEL_SNF, "Test 2 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_SNF, "bb 2 youuu....\r\n");
  8000dda:	490a      	ldr	r1, [pc, #40]	@ (8000e04 <main+0x80>)
  8000ddc:	2001      	movs	r0, #1
  8000dde:	f003 f873 	bl	8003ec8 <DBG_Channel_Printf>
-  DBG_Channel_Printf(CHANNEL_DBG, "Test 3 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_DBG, "bb 3 youuu....\r\n");
  8000de2:	4909      	ldr	r1, [pc, #36]	@ (8000e08 <main+0x84>)
  8000de4:	2002      	movs	r0, #2
  8000de6:	f003 f86f 	bl	8003ec8 <DBG_Channel_Printf>
-  DBG_Channel_Printf(CHANNEL_DBG, "Test 3 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_DBG, "bb 3 youuu....\r\n");
  8000dea:	4907      	ldr	r1, [pc, #28]	@ (8000e08 <main+0x84>)
  8000dec:	2002      	movs	r0, #2
  8000dee:	f003 f86b 	bl	8003ec8 <DBG_Channel_Printf>

@@ -108,12 +108,12 @@ int main(void)
 	#define INTRO_MSG "*** GEORGE KENT (M) BHD. ***\r\n"
   DBG_PrintNow((uint8_t *)INTRO_MSG, strlen(INTRO_MSG));
 
-  DBG_Channel_Printf(CHANNEL_COM, "Test 1 youuu....\r\n");
-  DBG_Channel_Printf(CHANNEL_COM, "Test 1 youuu....\r\n");
-  DBG_Channel_Printf(CHANNEL_SNF, "Test 2 youuu....\r\n");
-  DBG_Channel_Printf(CHANNEL_SNF, "Test 2 youuu....\r\n");
-  DBG_Channel_Printf(CHANNEL_DBG, "Test 3 youuu....\r\n");
-  DBG_Channel_Printf(CHANNEL_DBG, "Test 3 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_COM, "bb 1 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_COM, "bb 1 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_SNF, "bb 2 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_SNF, "bb 2 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_DBG, "bb 3 youuu....\r\n");
+  DBG_Channel_Printf(CHANNEL_DBG, "bb 3 youuu....\r\n");
   /* USER CODE END 2 */
 
   /* Infinite loop */

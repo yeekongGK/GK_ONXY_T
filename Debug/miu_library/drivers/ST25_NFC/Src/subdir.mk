@@ -5,19 +5,13 @@
 
 # Add inputs and outputs from these tool invocations to the build variables 
 C_SRCS += \
-../miu_library/drivers/ST25_NFC/Src/nfctag.c \
-../miu_library/drivers/ST25_NFC/Src/nfctag_ndef.c \
-../miu_library/drivers/ST25_NFC/Src/st25dv_io.c 
+../miu_library/drivers/ST25_NFC/Src/st25dv.c 
 
 OBJS += \
-./miu_library/drivers/ST25_NFC/Src/nfctag.o \
-./miu_library/drivers/ST25_NFC/Src/nfctag_ndef.o \
-./miu_library/drivers/ST25_NFC/Src/st25dv_io.o 
+./miu_library/drivers/ST25_NFC/Src/st25dv.o 
 
 C_DEPS += \
-./miu_library/drivers/ST25_NFC/Src/nfctag.d \
-./miu_library/drivers/ST25_NFC/Src/nfctag_ndef.d \
-./miu_library/drivers/ST25_NFC/Src/st25dv_io.d 
+./miu_library/drivers/ST25_NFC/Src/st25dv.d 
 
 
 # Each subdirectory must supply rules for building sources it contributes
@@ -27,7 +21,7 @@ miu_library/drivers/ST25_NFC/Src/%.o miu_library/drivers/ST25_NFC/Src/%.su miu_l
 clean: clean-miu_library-2f-drivers-2f-ST25_NFC-2f-Src
 
 clean-miu_library-2f-drivers-2f-ST25_NFC-2f-Src:
-	-$(RM) ./miu_library/drivers/ST25_NFC/Src/nfctag.cyclo ./miu_library/drivers/ST25_NFC/Src/nfctag.d ./miu_library/drivers/ST25_NFC/Src/nfctag.o ./miu_library/drivers/ST25_NFC/Src/nfctag.su ./miu_library/drivers/ST25_NFC/Src/nfctag_ndef.cyclo ./miu_library/drivers/ST25_NFC/Src/nfctag_ndef.d ./miu_library/drivers/ST25_NFC/Src/nfctag_ndef.o ./miu_library/drivers/ST25_NFC/Src/nfctag_ndef.su ./miu_library/drivers/ST25_NFC/Src/st25dv_io.cyclo ./miu_library/drivers/ST25_NFC/Src/st25dv_io.d ./miu_library/drivers/ST25_NFC/Src/st25dv_io.o ./miu_library/drivers/ST25_NFC/Src/st25dv_io.su
+	-$(RM) ./miu_library/drivers/ST25_NFC/Src/st25dv.cyclo ./miu_library/drivers/ST25_NFC/Src/st25dv.d ./miu_library/drivers/ST25_NFC/Src/st25dv.o ./miu_library/drivers/ST25_NFC/Src/st25dv.su
 
 .PHONY: clean-miu_library-2f-drivers-2f-ST25_NFC-2f-Src
 

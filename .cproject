@@ -76,9 +76,9 @@
 						</toolChain>
 					</folderInfo>
 					<sourceEntries>
-						<entry excluding="Tools|storage|Src|security|Scripts|RTOS|protocols|projects|network|massage|logger|ioctrl|failsafe|examples|drivers|documents|diagnosis|config|bootloaders|alarm|system" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="miu_library"/>
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Core"/>
 						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="Drivers"/>
+						<entry excluding="Tools|config|bootloaders|alarm|system|storage|Src|security|Scripts|RTOS|protocols|projects|network|message|logger|ioctrl|failsafe|examples|drivers|documents|diagnosis|massage" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="miu_library"/>
 					</sourceEntries>
 				</configuration>
 			</storageModule>
