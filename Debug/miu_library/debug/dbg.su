@@ -1,0 +1,16 @@
+../miu_library/debug/dbg.c:43:6:DBG_Init	16	static
+../miu_library/debug/dbg.c:65:6:DBG_Task	16	static
+../miu_library/debug/dbg.c:141:15:DBG_COM_PutByte	16	static
+../miu_library/debug/dbg.c:146:15:DBG_SNF_PutByte	16	static
+../miu_library/debug/dbg.c:151:15:DBG_DBG_PutByte	16	static
+../miu_library/debug/dbg.c:156:6:DBG_COM_PutString	16	static
+../miu_library/debug/dbg.c:164:6:DBG_SNF_PutString	16	static
+../miu_library/debug/dbg.c:172:6:DBG_DBG_PutString	16	static
+../miu_library/debug/dbg.c:180:6:DBG_DBG_PutNumber	32	static
+../miu_library/debug/dbg.c:203:6:DBG_Channel_Printf	292	static
+../miu_library/debug/dbg.c:253:6:DBG_PrintNow	32	static
+C:\ST\STM32CubeIDE_1.18.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/stdio.h:226:5:putchar	16	static
+../miu_library/debug/dbg.c:276:5:__io_putchar	16	static
+../miu_library/debug/dbg.c:282:5:_write	32	static
+../miu_library/debug/dbg.c:291:5:_read	32	static
+../miu_library/debug/dbg.c:297:9:__io_getcharNonBlocking	16	static
