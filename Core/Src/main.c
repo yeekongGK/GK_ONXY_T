@@ -105,7 +105,7 @@ int main(void)
   /* USER CODE BEGIN 2 */
   DBG_Init(&huart1);
 
-	#define INTRO_MSG "*** GEORGE KENT (M) BHD. ***\r\n"
+	#define INTRO_MSG "*** JULES 090126_1012 ***\r\n"
   DBG_PrintNow((uint8_t *)INTRO_MSG, strlen(INTRO_MSG));
 
   DBG_Channel_Printf(CHANNEL_COM, "bb 1 youuu....\r\n");
